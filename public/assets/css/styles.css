@@ -686,3 +686,9 @@ body.promo-open{overflow:hidden}
 
 .svc-posters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:28px 0}
 .svc-posters .svc-poster{margin:0;max-width:none}
+
+.vacancy__more{margin:.6rem 0 1rem;border:1px solid var(--line,#d9dcea);border-radius:10px;padding:.2rem .9rem}
+.vacancy__more summary{cursor:pointer;font-weight:700;color:var(--head);padding:.6rem 0}
+.vacancy__body h4{margin:1rem 0 .3rem;font-size:1.05rem;color:var(--head)}
+.vacancy__body h5{margin:.8rem 0 .2rem;font-size:.95rem;color:var(--head)}
+.vacancy__body ul{margin:.2rem 0 .6rem;padding-left:1.2rem}

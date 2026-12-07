@@ -496,6 +496,15 @@
   }
 
   /* ---------- Careers page: vacancies list and application form ---------- */
+  function vacancyDetails(d) {
+    if (!Array.isArray(d) || !d.length) return "";
+    var ul = function (a) { return a && a.length ? "<ul>" + a.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" : ""; };
+    var body = d.map(function (s) {
+      return "<h4>" + esc(s.h || "") + "</h4>" + (s.p || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + ul(s.items) +
+        (s.groups || []).map(function (g) { return "<h5>" + esc(g.h || "") + "</h5>" + ul(g.items); }).join("");
+    }).join("");
+    return '<details class="vacancy__more"><summary>Full job description</summary><div class="vacancy__body">' + body + "</div></details>";
+  }
   var vList = $("#vacancyList");
   if (vList) {
     var today = new Date().toISOString().slice(0, 10);
@@ -504,7 +513,7 @@
       vList.innerHTML = vacs.map(function (v) {
         var meta = [v.department, v.type, v.deadline ? "Apply by " + niceDate(v.deadline) : ""].filter(Boolean).map(esc).join(" · ");
         return '<article class="vacancy"><h3>' + esc(v.title) + "</h3>" + (meta ? '<p class="vacancy__meta">' + meta + "</p>" : "") +
-          (v.summary ? "<p>" + esc(v.summary) + "</p>" : "") +
+          (v.summary ? "<p>" + esc(v.summary) + "</p>" : "") + vacancyDetails(v.details) +
           '<p><a class="btn btn--primary btn--sm" href="#apply" data-vacancy="' + esc(v.title) + '">Apply for this role</a>' +
           (v.link ? ' <a class="news__more" href="' + esc(v.link) + '" target="_blank" rel="noopener">Full advert <span aria-hidden="true">&rarr;</span></a>' : "") + "</p></article>";
       }).join("");

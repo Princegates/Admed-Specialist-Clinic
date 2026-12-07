@@ -90,8 +90,97 @@ window.ADMED = {
   // { title: "Registered Nurse (Dialysis)", department: "Dialysis unit", type: "Full-time",
   //   deadline: "2026-11-30", summary: "Two or three sentences about the role and requirements.",
   //   link: "https://optional-link-to-the-full-advert" }
-  // deadline, type, department, summary and link are optional. Vacancies past their deadline are hidden.
-  vacancies: [],
+  // details (optional) is the full job description shown under "Full job description": a list of
+  // { h: "Heading", p: ["paragraph"], items: ["bullet"], groups: [{ h: "Sub-heading", items: ["bullet"] }] }.
+  // deadline, type, department, summary, details and link are optional. Vacancies past their deadline are hidden.
+  vacancies: [
+    {
+      "title": "Healthcare Business Development & Patient Acquisition Officer",
+      "department": "Business Development & Marketing",
+      "type": "Full-time",
+      "summary": "Drive the growth of ADMed Specialist Clinic by attracting new patients, building relationships with healthcare professionals and institutions, and developing corporate healthcare partnerships. Based at the clinic in Spintex, Accra. Reports to the Managing Director.",
+      "details": [
+        {
+          "h": "Job purpose",
+          "p": [
+            "To drive the growth of ADMed Specialist Clinic by attracting new patients, strengthening relationships with healthcare professionals and institutions, developing corporate healthcare partnerships and increasing awareness and utilisation of the clinic's medical services.",
+            "The officer will be expected to identify business opportunities, implement marketing initiatives and translate these opportunities into measurable growth in patient numbers and revenue."
+          ]
+        },
+        {
+          "h": "Key responsibilities",
+          "groups": [
+            {
+              "h": "Patient acquisition and growth",
+              "items": [
+                "Identify and implement strategies to attract new patients.",
+                "Promote the clinic's specialist consultations and diagnostic services.",
+                "Develop community-based patient acquisition initiatives.",
+                "Follow up on patient enquiries and appointment requests.",
+                "Identify opportunities to improve patient retention."
+              ]
+            },
+            {
+              "h": "Medical referral network development",
+              "items": [
+                "Build professional relationships with general practitioners and specialist doctors.",
+                "Establish appropriate referral relationships with hospitals, clinics and medical centres.",
+                "Develop institutional partnerships for patient referrals and continuity of care.",
+                "Conduct regular visits to potential referral partners."
+              ]
+            },
+            {
+              "h": "Corporate and institutional marketing",
+              "items": [
+                "Identify companies, schools, churches and organisations requiring healthcare services.",
+                "Develop corporate medical screening proposals.",
+                "Secure corporate laboratory and specialist consultation arrangements.",
+                "Develop relationships with health insurance providers and administrators."
+              ]
+            },
+            {
+              "h": "Service promotion",
+              "items": [
+                "Actively market the following ADMed services: specialist consultations; nephrology and dialysis services; Physician Specialist Clinic; Urology Clinic; Gynaecology Clinic; Cardiac Clinic; haematology services; and medical laboratory services."
+              ]
+            },
+            {
+              "h": "Reporting and performance management",
+              "items": [
+                "Prepare weekly business development reports.",
+                "Maintain a database of prospective and existing corporate clients.",
+                "Track patient acquisition sources.",
+                "Monitor marketing expenditure and campaign effectiveness.",
+                "Submit monthly growth and revenue performance reports."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Qualifications and experience",
+          "items": [
+            "HND or Bachelor's degree in Marketing, Business Administration, Healthcare Management, Sales or a related discipline.",
+            "At least 2 years of experience in marketing, sales or business development.",
+            "Healthcare industry experience is an advantage.",
+            "Excellent communication, presentation and negotiation skills.",
+            "Ability to prepare business proposals and reports.",
+            "Good computer skills, including Microsoft Office and social media platforms.",
+            "Willingness to undertake field visits and business meetings."
+          ]
+        },
+        {
+          "h": "Personal attributes",
+          "items": [
+            "Target-driven and proactive.",
+            "Persuasive but professional.",
+            "Strong networking and relationship-building skills.",
+            "Comfortable working independently.",
+            "Able to demonstrate measurable business results."
+          ]
+        }
+      ]
+    }
+  ],
 
   // Pop-up announcements, shown once per visit as slides (the first one shows first).
   // Each: { src: "assets/photos/flyer.jpg", alt: "Describe the flyer for screen readers",
