@@ -95,10 +95,10 @@ window.ADMED = {
   // deadline, type, department, summary, details and link are optional. Vacancies past their deadline are hidden.
   vacancies: [
     {
-      "title": "Healthcare Business Development & Social Media Manager",
-      "department": "Business Development, Marketing & Social Media",
+      "title": "Healthcare Business Development Manager",
+      "department": "Business Development & Marketing",
       "type": "Full-time",
-      "summary": "Drive the growth of ADMed Specialist Clinic by attracting new patients, building relationships with healthcare professionals and institutions, and developing corporate healthcare partnerships, with responsibility for the clinic's social media presence. Based at the clinic in Spintex, Accra. Reports to the Managing Director.",
+      "summary": "Drive the growth of ADMed Specialist Clinic by attracting new patients, building relationships with healthcare professionals and institutions, and developing corporate healthcare partnerships. Based at the clinic in Spintex, Accra. Reports to the Managing Director.",
       "details": [
         {
           "h": "Job purpose",
@@ -139,7 +139,7 @@ window.ADMED = {
               ]
             },
             {
-          "h": "Social media and digital presence",
+          "h": "Social media management",
           "items": [
             "Manage the clinic's social media accounts, including Instagram and Facebook.",
             "Plan and publish regular content that promotes the clinic's services, clinic days and health information.",
