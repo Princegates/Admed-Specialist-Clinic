@@ -95,7 +95,7 @@ window.ADMED = {
   // deadline, type, department, summary, details and link are optional. Vacancies past their deadline are hidden.
   vacancies: [
     {
-      "title": "Healthcare Business Development & Patient Acquisition Officer",
+      "title": "Healthcare Business Development Manager",
       "department": "Business Development & Marketing",
       "type": "Full-time",
       "summary": "Drive the growth of ADMed Specialist Clinic by attracting new patients, building relationships with healthcare professionals and institutions, and developing corporate healthcare partnerships. Based at the clinic in Spintex, Accra. Reports to the Managing Director.",
@@ -104,7 +104,7 @@ window.ADMED = {
           "h": "Job purpose",
           "p": [
             "To drive the growth of ADMed Specialist Clinic by attracting new patients, strengthening relationships with healthcare professionals and institutions, developing corporate healthcare partnerships and increasing awareness and utilisation of the clinic's medical services.",
-            "The officer will be expected to identify business opportunities, implement marketing initiatives and translate these opportunities into measurable growth in patient numbers and revenue."
+            "The manager will be expected to identify business opportunities, implement marketing initiatives and translate these opportunities into measurable growth in patient numbers and revenue."
           ]
         },
         {
