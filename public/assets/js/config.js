@@ -199,9 +199,9 @@ window.ADMED = {
   popups: [
     { src: "assets/photos/promo-nephrology.jpg?v=2", service: "Nephrology",
       alt: "Nephrology service: specialist kidney care for your health and well-being. Clinic days: Saturdays at 10:00 AM. Call 024 356 0080 to book an appointment." },
-    { src: "assets/photos/promo-urology.jpg", service: "Urology",
+    { src: "assets/photos/promo-urology.jpg?v=2", service: "Urology",
       alt: "Urology services: expert care for better urinary health. Conditions treated include prostate care, urinary tract infections, kidney and bladder disorders, male infertility evaluation, urinary incontinence, bed wetting in children and testicular disorders. Every Tuesday at 10:00 AM. 6 Worship Curve, Spintex Road. Call 024 356 0080." },
-    { src: "assets/photos/promo-physician.jpg", service: "Physician Specialist",
+    { src: "assets/photos/promo-physician.jpg?v=2", service: "Physician Specialist",
       alt: "Physician Specialist Clinic: comprehensive adult medical care, including general consultation, hypertension, diabetes, heart disease risk assessment, respiratory, gastrointestinal, thyroid and endocrine conditions, blood disorders and anaemia, chronic disease management and preventive check-ups. Clinic days: Fridays, 10:00 AM to 12:00 PM. Call 024 356 0080." }
   ],
 
@@ -470,9 +470,9 @@ window.ADMED = {
     { type: "clinic", title: "Hypertension: the silent killer", summary: "Health awareness from the clinic.", image: "assets/photos/news-hypertension.jpg" },
     { type: "clinic", title: "Nephrology service", summary: "Clinic days: Saturdays at 10:00 AM.", image: "assets/photos/news-nephrology.jpg?v=2" },
     { type: "clinic", title: "Know when you need a gynaecologist", summary: "Clinic days: Fridays.", image: "assets/photos/news-gynecology.jpg?v=2" },
-    { type: "clinic", title: "Haematology services", summary: "Specialist-led care.", image: "assets/photos/news-hematology.jpg" },
-    { type: "clinic", title: "Urology clinic", summary: "Urinary and men's health.", image: "assets/photos/news-urology.jpg" },
-    { type: "clinic", title: "Live a healthy lifestyle with your family", summary: "From the clinic.", image: "assets/photos/news-family.jpg" }
+    { type: "clinic", title: "Haematology services", summary: "Specialist-led care.", image: "assets/photos/news-hematology.jpg?v=2" },
+    { type: "clinic", title: "Urology clinic", summary: "Urinary and men's health.", image: "assets/photos/news-urology.jpg?v=2" },
+    { type: "clinic", title: "Live a healthy lifestyle with your family", summary: "From the clinic.", image: "assets/photos/news-family.jpg?v=2" }
     // Local news example (remove the // to use):
     // { type: "local", date: "2026-10-14", title: "Short headline in your own words", summary: "One or two sentences summarising the story.", source: "Ghana Health Service", link: "https://example.com/the-article" }
   ],

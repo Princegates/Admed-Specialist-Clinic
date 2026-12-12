@@ -74,8 +74,8 @@ SERVICES = [
    ["In-House Laboratory Services", "We now have an in-house laboratory. Access reliable and timely laboratory investigations through our in-house laboratory. Our facility provides essential diagnostic testing to support accurate clinical assessments, guide treatment decisions and ensure continuous monitoring of your health and progress."],
   ],
   "posters": [
-   ["dialysis-service.jpg", "ADMed Specialist Clinic dialysis service flyer: expert care every session, a comfortable treatment area, flexible scheduling and patient-centred care. Call 024 356 0080 to book."],
-   ["dialysis-weekend.jpg", "Dialysis that fits your life: one session during the week and one at the weekend (Saturday or Sunday) for patients who are still working. Call 024 356 0080."],
+   ["dialysis-service.jpg?v=2", "ADMed Specialist Clinic dialysis service flyer: expert care every session, a comfortable treatment area, flexible scheduling and patient-centred care. Call 024 356 0080 to book."],
+   ["dialysis-weekend.jpg?v=2", "Dialysis that fits your life: one session during the week and one at the weekend (Saturday or Sunday) for patients who are still working. Call 024 356 0080."],
   ],
   "faq": [
    ["What is haemodialysis (hemodialysis)?", "Haemodialysis, also spelt hemodialysis, is a treatment that does part of the work of failed kidneys. A dialysis machine takes blood from the body, filters out waste products and extra fluid, and returns the cleaned blood. A session usually lasts about 4 hours, and two to three sessions a week are usually needed."],
