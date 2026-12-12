@@ -57,7 +57,7 @@ window.ADMED = {
   // Photos -----------------------------------------------------------------
   // Put image files in /assets/photos/ and list them here.
   photos: {
-    hero: "assets/photos/clinic-building-full.jpg",
+    hero: "assets/photos/clinic-building-full.jpg?v=2",
     about: "assets/photos/about-corridor.jpg",
     // Photo tiles in the Specialties section (optional)
     services: {
@@ -197,7 +197,7 @@ window.ADMED = {
   //         service: "Dialysis Treatment" }   // service pre-selects the booking form (optional)
   // Leave the list empty to switch the pop-up off.
   popups: [
-    { src: "assets/photos/promo-nephrology.jpg", service: "Nephrology",
+    { src: "assets/photos/promo-nephrology.jpg?v=2", service: "Nephrology",
       alt: "Nephrology service: specialist kidney care for your health and well-being. Clinic days: Saturdays at 10:00 AM. Call 024 356 0080 to book an appointment." },
     { src: "assets/photos/promo-urology.jpg", service: "Urology",
       alt: "Urology services: expert care for better urinary health. Conditions treated include prostate care, urinary tract infections, kidney and bladder disorders, male infertility evaluation, urinary incontinence, bed wetting in children and testicular disorders. Every Tuesday at 10:00 AM. 6 Worship Curve, Spintex Road. Call 024 356 0080." },
@@ -468,8 +468,8 @@ window.ADMED = {
       ]
     },
     { type: "clinic", title: "Hypertension: the silent killer", summary: "Health awareness from the clinic.", image: "assets/photos/news-hypertension.jpg" },
-    { type: "clinic", title: "Nephrology service", summary: "Clinic days: Saturdays at 10:00 AM.", image: "assets/photos/news-nephrology.jpg" },
-    { type: "clinic", title: "Know when you need a gynaecologist", summary: "Clinic days: Fridays.", image: "assets/photos/news-gynecology.jpg" },
+    { type: "clinic", title: "Nephrology service", summary: "Clinic days: Saturdays at 10:00 AM.", image: "assets/photos/news-nephrology.jpg?v=2" },
+    { type: "clinic", title: "Know when you need a gynaecologist", summary: "Clinic days: Fridays.", image: "assets/photos/news-gynecology.jpg?v=2" },
     { type: "clinic", title: "Haematology services", summary: "Specialist-led care.", image: "assets/photos/news-hematology.jpg" },
     { type: "clinic", title: "Urology clinic", summary: "Urinary and men's health.", image: "assets/photos/news-urology.jpg" },
     { type: "clinic", title: "Live a healthy lifestyle with your family", summary: "From the clinic.", image: "assets/photos/news-family.jpg" }
